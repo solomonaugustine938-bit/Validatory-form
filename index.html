@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title></title>
+ <link rel="stylesheet" href="sign in.css">
+</head>
+<body>
+ <div>
+  <h1 class="sign">Sign In</h1>
+  <h2 class="well">Welcome to my page</h3>
+  <p class="in">sign in with your email and password</p>
+ </div>
+ <div class="all">
+  <form action="" id="signform">
+ <label for="">Email</label><br>
+ <input type="email" placeholder="Enter Your Email" id="email" required><br>
+ <div class="error" id="emailError"></div>
+ <div class="pass">
+ <label for="">Password</label><br>
+ <input type="password" placeholder="Enter Your Password" id="password">
+ <div class="error" id="passwordError"></div>
+ </div>
+</form>
+ </div>
+ <p class="for" onclick="alert('A password has been sent to your email')">forgot password</p>
+ <button type="submit" id="newBtn">Sign In</button>
+ <div class="success-message" id="successMessage"></div>
+ <p class="don">Dont have an accout? <a href="signup.html">Sign up now</a></p>
+ <script src="sign in.js"></script>
+</body>
+</html>

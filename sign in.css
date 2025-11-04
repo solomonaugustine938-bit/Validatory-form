@@ -1,0 +1,146 @@
+body{
+ background-color:#11054F;
+}
+
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+.sign{
+ text-align: center;
+ margin-top: 40px;
+ color: #fff;
+}
+
+.well{
+ text-align: center;
+ margin-top: 40px;
+ color: #fff;
+}
+
+.in{
+ text-align: center;
+ color: #fff;
+ margin-top: 8px;
+}
+
+label{
+ margin-left: 20px;
+ font-size: 30px;
+ padding-top: 60px;
+ color: deepskyblue;
+}
+
+input{
+ margin-left: 20px;
+ margin-top: 20px;
+ width: 315px;
+ outline: none;
+ border: none;
+ background-color: #11054f;
+ height: 30px;
+ font-size: 30px;
+ color: lightgrey;
+ border-top: none;
+ border-left: none;
+ border-right: none;
+}
+
+input:focus{
+ outline: none;
+ border-bottom: 2px solid white;
+ border-color: deepskyblue;
+}
+
+.all{
+ margin-top: 60px;
+}
+
+input::placeholder{
+ font-size: 25px;
+ color: gray;
+}
+
+.for{
+ margin-top: 30px;
+ color: #fff;
+}
+
+button{
+ width: 310px;
+ height: 45px;
+ font-size: 20px;
+ margin-left: 25px;
+ margin-top: 40px;
+ border-radius: 15px;
+ border: none;
+ background-color: deepskyblue;
+ color: #fff;
+}
+
+
+.don{
+ margin-top: 30px;
+ text-align: center;
+ color: #fff;
+}
+
+a{
+ color: deepskyblue;
+ text-decoration: none;
+}
+
+.success-message{
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.error{
+ color: red;
+ font-size: 18px;
+ margin-left: 20px;
+ margin-top: 7px;
+}
+
+hr{
+ margin-left: 20px;
+}
+
+.pass{
+ margin-top: 30px;
+}
+
+@media (orientation: landscape) {
+ .for{
+  text-align: center;
+ }
+ label{
+  margin-left: 200px;
+ }
+ 
+input{
+ margin-left: 200px;
+ background-color: purple;
+}
+ body{
+  background-color: purple;
+ }
+ 
+ button{
+  margin-left: 200px;
+ }
+ 
+ .error{
+  margin-left: 200px;
+ }
+}
+
+@media (orientation: portrait) {
+ .for{
+  margin-left: 230px;
+ }
+}

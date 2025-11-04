@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title></title>
+ <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+ <div>
+  <header class="head">
+   <h2 class="back"><a href="sign in.html" class="back"><== </a></h2>
+   <h1 class="up">Sign Up</h1>
+  </header>
+  <form action="" class="all" id="signupForm">
+   <div class="form-group" id="formGroup">
+    <label for="">First name</label><br>
+    <input type="text" placeholder="Firstname" id="name">
+    <div class="error" id="nameError"></div>
+   </div>
+   <div class="form-group" id="formGroup">
+    <label for="">Last name</label><br>
+    <input type="text" placeholder="Lastname" id="lastName">
+    <div class="error" id="lastnameError"></div>
+   </div>
+   <div class="form-group" id="formGroup">
+    <label for="">Email</label><br>
+    <input type="email" placeholder="Email address" id="email">
+    <div class="error" id="emailError"></div>
+   </div>
+   <div class="sec">
+   <label for="">Select gender</label>
+   <select name="">
+    <option value="" id="select">None</option>
+    <option value="">Male</option>
+    <option value="">Female</option>
+   </select>
+   <div class="error" id="selectError"></div>
+   </div>
+   <div class="pass" id="formGroup">
+    <label for="">Password</label>
+    <input type="password" placeholder="Password" id="password">
+    <div class="error" id="passwordError"></div>
+   </div>
+   <div class="pass" id="formGroup">
+    <textarea name="" id="message" cols="30" rows="10" placeholder="Description..."></textarea>
+    <div class="error" id="messageError"></div>
+   </div>
+   <button type="submit" id="newBtn">Sign Up</button>
+   <div id="successMessage" class="success-message"></div>
+  </form>
+ </div>
+ <script src="signup.js"></script>
+</body>
+</html>
